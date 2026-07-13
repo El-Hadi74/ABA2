@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدورة التدريبية لـ تحليل السلوك التطبيقي | ABA Course</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: IBM Plex Sans Arabic للخطوط الهندسية الراقية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;650;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: #F8F9FA;
+        }
+        .clean-border {
+            border: 1.5px solid #1A1A1A;
+        }
+        .flat-shadow {
+            box-shadow: 4px 4px 0px #1A1A1A;
+        }
+    </style>
+</head>
+<body class="text-[#1A1A1A] antialiased">
+
+    <!-- شريط التنقل (Navbar) -->
+    <nav class="border-b-2 border-[#1A1A1A] bg-white sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex justify-between items-center">
+            
+            <!-- زر Enroll Now على اليمين البرمجي (اليسار البصري) -->
+            <div>
+                <a href="#contact" class="inline-block bg-[#1A1A1A] text-white px-6 py-2.5 rounded font-medium text-sm hover:bg-gray-800 transition-colors">
+                    سجل في الدورة (Enroll Now)
+                </a>
+            </div>
+
+            <!-- روابط التنقل -->
+            <div class="hidden md:flex items-center space-x-reverse space-x-8 text-sm font-semibold text-gray-600">
+                <a href="#home" class="text-[#1A1A1A] hover:text-black transition-colors">الرئيسية</a>
+                <a href="#course" class="hover:text-[#1A1A1A] transition-colors">المحتوى التدريبي</a>
+                <a href="#details" class="hover:text-[#1A1A1A] transition-colors">خطة الدراسة</a>
+                <a href="#about" class="hover:text-[#1A1A1A] transition-colors">عن الدورة</a>
+                <a href="#contact" class="hover:text-[#1A1A1A] transition-colors">تواصل معنا</a>
+            </div>
+
+            <!-- اسم الدورة كشعار -->
+            <div class="font-bold text-lg tracking-tight">
+                دورة تحليل السلوك التطبيقي <span class="text-blue-600">ABA</span>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- البهو الرئيسي (Hero Section) -->
+    <section id="home" class="py-20 px-6 max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6 text-right">
+            <div class="inline-block bg-blue-50 text-blue-700 text-xs font-bold px-3 py-1 rounded border border-blue-200">
+                تسجيل مفتوح | دفعة 2026
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-bold text-[#1A1A1A] leading-tight tracking-tight">
+                التدريب العملي الشامل على <br>
+                <span class="text-blue-600">مبادئ وفنيات الـ ABA</span> لتعديل السلوك
+            </h1>
+            <p class="text-gray-650 text-md sm:text-lg font-normal leading-relaxed text-gray-600 max-w-xl">
+                دورة تطبيقية مكثفة مصممة لتنقلك من فهم الإطار النظري إلى ممارسة وتحليل السلوك بشكل علمي دقيق، والتعامل الاحترافي مع اضطرابات طيف التوحد والصعوبات النمائية لدى الأطفال.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-2">
+                <a href="#contact" class="bg-blue-650 bg-blue-600 text-white px-8 py-3.5 rounded font-semibold text-sm hover:bg-blue-700 transition-colors">
+                    احجز مقعدك الآن
+                </a>
+                <a href="#course" class="bg-white border-2 border-[#1A1A1A] text-[#1A1A1A] px-8 py-3.5 rounded font-semibold text-sm flat-shadow hover:bg-gray-50 transition-all">
+                    عرض المحاور العلمية
+                </a>
+            </div>
+        </div>
+
+        <!-- الصورة الجانبية بتأثير هندسي نظيف -->
+        <div class="lg:col-span-5 flex justify-center w-full">
+            <div class="w-full bg-white p-3 clean-border flat-shadow rounded">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80" alt="Learning" class="w-full h-72 object-cover rounded-sm">
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تفاصيل ومحاور الكورس -->
+    <section id="course" class="py-20 px-6 bg-white border-t-2 border-b-2 border-[#1A1A1A]">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16 text-right">
+                <h2 class="text-2xl sm:text-3xl font-bold text-[#1A1A1A]">محاور الدورة الرئيسية</h2>
+                <p class="text-gray-550 text-gray-500 text-sm mt-1">المنهج العلمي الذي ستتدرب عليه خطوة بخطوة</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- كرت 1 -->
+                <div class="bg-white p-8 clean-border rounded space-y-4">
+                    <div class="text-xs font-bold text-blue-600 uppercase">المحور الأول</div>
+                    <h3 class="text-lg font-bold text-[#1A1A1A]">قياس السلوك وتسجيله</h3>
+                    <p class="text-gray-650 text-sm font-normal text-gray-600 leading-relaxed">التعرف على الطرق المباشرة لقياس تكرار السلوك، المدة الزمنية، ونسب الحدوث وتحويلها إلى رسوم بيانية.</p>
+                </div>
+
+                <!-- كرت 2 -->
+                <div class="bg-white p-8 clean-border rounded space-y-4">
+                    <div class="text-xs font-bold text-blue-600 uppercase">المحور الثاني</div>
+                    <h3 class="text-lg font-bold text-[#1A1A1A]">التقييم الوظيفي (Functional Assessment)</h3>
+                    <p class="text-gray-650 text-sm font-normal text-gray-600 leading-relaxed">فهم الأسباب الأربعة الأساسية وراء أي سلوك يقوم به الطفل وكيفية تحليل المثيرات البيئية.</p>
+                </div>
+
+                <!-- كرت 3 -->
+                <div class="bg-white p-8 clean-border rounded space-y-4">
+                    <div class="text-xs font-bold text-blue-600 uppercase">المحور الثالث</div>
+                    <h3 class="text-lg font-bold text-[#1A1A1A]">خطط التدخل وتقليل السلوكيات</h3>
+                    <p class="text-gray-650 text-sm font-normal text-gray-600 leading-relaxed">بناء فنيات التعزيز التفاضلي، تشكيل السلوك الجديد وتعميمه في بيئة الطفل الطبيعية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم إضافي: تفاصيل الجلسات / خطة الدراسة (تفاصيل تفصل مظهر الموقع عن الـ AI الجاهز) -->
+    <section id="details" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="grid lg:grid-cols-12 gap-12 items-start">
+            
+            <div class="lg:col-span-5 space-y-6 bg-white p-8 clean-border rounded flat-shadow">
+                <h3 class="text-xl font-bold text-[#1A1A1A]">متطلبات حضور الدورة:</h3>
+                <ul class="space-y-4 text-sm font-medium text-gray-700">
+                    <li class="flex items-center gap-3">
+                        <span class="w-2 h-2 bg-blue-600 rounded-full"></span>
+                        <span>الأخصائيون النفسيون والتربيون الراغبون في تطوير مهاراتهم.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-2 h-2 bg-blue-600 rounded-full"></span>
+                        <span>أولياء الأمور المهتمون بتعلم أسس علمية للتعامل مع أطفالهم.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-2 h-2 bg-blue-600 rounded-full"></span>
+                        <span>لا تشترط خبرة مسبقة عميقة؛ نبدأ من الأساسيات.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-7 space-y-6">
+                <h2 class="text-2xl font-bold text-[#1A1A1A]">الخطة الزمنية والعملية للدورة</h2>
+                <div class="space-y-4">
+                    <div class="p-5 bg-white rounded border-r-4 border-blue-600 flex justify-between items-center shadow-sm">
+                        <div>
+                            <h4 class="font-bold text-sm text-[#1A1A1A]">اللقاءات النظرية والتأصيل العلمي</h4>
+                            <p class="text-xs text-gray-550 text-gray-500 mt-1">شرح المصطلحات الأساسية وفهم السلوك الإنساني.</p>
+                        </div>
+                        <span class="text-xs font-bold bg-gray-100 px-3 py-1 rounded">الأسبوع 1 - 2</span>
+                    </div>
+
+                    <div class="p-5 bg-white rounded border-r-4 border-blue-600 flex justify-between items-center shadow-sm">
+                        <div>
+                            <h4 class="font-bold text-sm text-[#1A1A1A]">ورش العمل وتطبيقات الفيديوهات الحية</h4>
+                            <p class="text-xs text-gray-550 text-gray-500 mt-1">عرض حالات واقعية ومحاكاة طرق رصد وجمع البيانات وعمل الـ Graphs.</p>
+                        </div>
+                        <span class="text-xs font-bold bg-gray-100 px-3 py-1 rounded">الأسبوع 3 - 4</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- قسم عن الدورة (About Section) -->
+    <section id="about" class="py-20 px-6 bg-gray-100 border-t-2 border-[#1A1A1A]">
+        <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-right">
+                <h2 class="text-2xl sm:text-3xl font-bold text-[#1A1A1A]">عن الدورة التدريبية ومميزاتها</h2>
+                <p class="text-gray-600 text-md leading-relaxed font-normal">
+                    تم إعداد هذا البرنامج ليكون دليلاً عملياً خالصاً. نركز فيه على الأدوات الحقيقية التي يحتاجها أي شخص داخل الغرفة العلاجية أو الصف الدراسي للتعامل مع السلوكيات الصعبة وتوجيهها وبنائها من جديد بنجاح.
+                </p>
+                <div class="grid grid-cols-2 gap-4 text-sm font-semibold text-gray-700">
+                    <div class="p-3 bg-white rounded border border-gray-200">✓ شهادة حضور للدورة</div>
+                    <div class="p-3 bg-white rounded border border-gray-200">✓ نماذج استمارات جاهزة للطباعة</div>
+                    <div class="p-3 bg-white rounded border border-gray-200">✓ مادة علمية شاملة PDF</div>
+                    <div class="p-3 bg-white rounded border border-gray-200">✓ تطبيقات عملية مكثفة</div>
+                </div>
+            </div>
+            <div class="flex justify-center w-full">
+                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80" alt="Session Overview" class="rounded clean-border flat-shadow w-full h-72 object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تواصل معنا / فورم التسجيل (Contact) -->
+    <section id="contact" class="py-20 px-6 bg-white border-t-2 border-[#1A1A1A]">
+        <div class="max-w-xl mx-auto bg-white p-8 md:p-10 clean-border flat-shadow rounded">
+            <div class="text-center mb-8 space-y-2">
+                <h2 class="text-2xl font-bold text-[#1A1A1A]">استمارة التسجيل والاستفسار</h2>
+                <p class="text-gray-500 text-xs">اترك بياناتك وسيتواصل معك منسق الدورة عبر الهاتف أو الواتساب</p>
+            </div>
+
+            <!-- الفورم المطلوب بدقة -->
+            <form class="space-y-5 text-right">
+                <div>
+                    <label class="block text-xs font-bold text-[#1A1A1A] mb-2">الاسم بالكامل</label>
+                    <input type="text" placeholder="أدخل اسمك هنا" required
+                        class="w-full p-3 rounded bg-white border-2 border-[#1A1A1A] text-sm focus:outline-none focus:bg-gray-50 font-normal">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-[#1A1A1A] mb-2">البريد الإلكتروني</label>
+                    <input type="email" placeholder="example@domain.com" required
+                        class="w-full p-3 rounded bg-white border-2 border-[#1A1A1A] text-sm focus:outline-none focus:bg-gray-50 font-normal text-left" dir="ltr">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-[#1A1A1A] mb-2">الملاحظات أو التخصص الحالي</label>
+                    <textarea rows="4" placeholder="اكتب تخصصك أو أي استفسار تود طرحه..."
+                        class="w-full p-3 rounded bg-white border-2 border-[#1A1A1A] text-sm focus:outline-none focus:bg-gray-50 font-normal"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3.5 rounded border-2 border-[#1A1A1A] flat-shadow hover:bg-blue-700 transition-colors cursor-pointer text-sm">
+                    إرسال البيانات والتسجيل
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- الفوتر (Footer) -->
+    <footer class="bg-[#1A1A1A] text-gray-400 py-8 text-center text-xs font-medium border-t-2 border-black">
+        <p>© 2026 جميع الحقوق محفوظة للدورة التدريبية المتقدمة في الـ ABA.</p>
+    </footer>
+
+</body>
+</html>
